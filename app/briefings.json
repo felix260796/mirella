@@ -1,6 +1,13 @@
 {
- "updated": "2026-11-30T06:45:24Z",
+ "updated": "2026-12-01T06:45:17Z",
  "items": [
+  {
+   "id": "1a2305984e4d5dc5",
+   "d": "2026-12-01",
+   "kind": "morgen",
+   "title": "Briefing 1. Dezember",
+   "pdf": "briefings/Briefing_2026-12-01_morgen.pdf"
+  },
   {
    "id": "1a22b334138b8351",
    "d": "2026-11-30",
@@ -49,13 +56,6 @@
    "kind": "morgen",
    "title": "Briefing 24. November",
    "pdf": "briefings/Briefing_2026-11-24_morgen.pdf"
-  },
-  {
-   "id": "1a20726a5245d355",
-   "d": "2026-11-23",
-   "kind": "morgen",
-   "title": "Briefing 23. November",
-   "pdf": "briefings/Briefing_2026-11-23_morgen.pdf"
   }
  ]
 }
